@@ -2416,7 +2416,7 @@ config entry, enabled by default.
 +#endif /* End of __EN8811H_H */
 --- a/drivers/net/phy/Kconfig
 +++ b/drivers/net/phy/Kconfig
-@@ -159,6 +159,16 @@
+@@ -159,6 +159,16 @@ config AIR_EN8811H_PHY
  	help
  	  Currently supports the Airoha EN8811H PHY.
  
